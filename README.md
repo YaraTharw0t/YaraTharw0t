@@ -1,13 +1,9 @@
 <p align="center">
-  <img src="assets/Debbie%20Balboa.gif" width="100%" alt="Yara Tharwat workspace"/>
+  <img src="https://raw.githubusercontent.com/YaraTharw0t/YaraTharw0t/main/assets/card.svg" alt="Yara Tharwat — Front-End Angular Developer" width="49%"/>
+  <img src="assets/Debbie%20Balboa.gif" alt="Yara's workspace" width="49%"/>
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/YaraTharw0t/YaraTharw0t/main/assets/header.svg" alt="Yara Tharwat — Front-End Angular Developer" width="880"/>
-</p>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/YaraTharw0t/YaraTharw0t/main/assets/now.svg" alt="currently building" width="720"/>
-</p>
+<p align="center"><strong>Driven by curiosity, clean code, and passion for smooth user experiences.</strong></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white" height="22"/>
