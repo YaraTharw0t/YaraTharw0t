@@ -1,131 +1,105 @@
-<div align="center">
+<p align="center">
+  <img src="assets/Debbie%20Balboa.gif" width="100%" alt="Yara Tharwat workspace"/>
+</p>
 
-  <!-- Banner From Your Assets Folder -->
-  <img src="assets/Debbie Balboa.gif" width="100%" alt="Yara Tharwat Workspace" />
+<p align="center">
+  <img src="https://raw.githubusercontent.com/YaraTharw0t/YaraTharw0t/main/assets/header.svg" alt="Yara Tharwat — Front-End Angular Developer" width="880"/>
+</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/YaraTharw0t/YaraTharw0t/main/assets/now.svg" alt="currently building" width="720"/>
+</p>
 
-  <br /><br />
-
-  <!-- Fixed Name Header -->
-  <h1>Hi, I'm Yara Tharwat 🦋</h1>
-
-  <!-- Fixed Width Typing Animation (Strong Front-End Focus) -->
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=24&pause=1000&color=F472B6&center=true&vCenter=true&width=650&height=50&lines=Frontend+Angular+Developer;Angular+%26+Modern+Web+Architecture;Building+Scalable+Single+Page+Apps;RxJS+%26+Clean+Component+Architecture" alt="Typing SVG" />
-  </a>
-
-  <p><strong>Driven by curiosity, clean code, and passion for smooth user experiences.</strong></p>
-
-  <!-- Badges -->
-  <a href="mailto:yara2563th@gmail.com">
-    <img src="https://img.shields.io/badge/GMAIL-yara2563th%40gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://linkedin.com/in/yara-tharwat">
-    <img src="https://img.shields.io/badge/LINKEDIN-YARA%20THARWAT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/YaraTharw0t">
-    <img src="https://img.shields.io/badge/FOLLOWERS-2-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Followers" />
-  </a>
-
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white" height="22"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" height="22"/>
+  <img src="https://img.shields.io/badge/RxJS-B7178C?style=flat&logo=reactivex&logoColor=white" height="22"/>
+  <img src="https://img.shields.io/badge/NgRx-BA2BD2?style=flat&logo=ngrx&logoColor=white" height="22"/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white" height="22"/>
+  <img src="https://img.shields.io/badge/SCSS-CC6699?style=flat&logo=sass&logoColor=white" height="22"/>
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white" height="22"/>
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white" height="22"/>
+</p>
 
 ---
 
-## 💫 About Me
+Front-End Angular developer from Egypt. I build clean, accessible and fast web
+apps with Angular (v16–v20), TypeScript and RxJS, and I care about what happens
+after the component works: the architecture, the loading time, and how it
+feels on a small phone screen.
 
-| 🎯 Mission | 🏆 Achievement | 🎨 Passion |
+Most of my days look like this: a Figma design that needs to become a real,
+responsive screen; a dashboard that has to talk to a dozen REST APIs without
+freezing; a component that should be standalone and reusable instead of
+copied three times. That is the work, and I enjoy it.
+
+I also led the front-end of **Learnify**, an AI-native platform for university
+management and education for autistic children.
+
+## What I work with
+
+- **Angular** v16–v20, Standalone Components, Signals, lazy loading, custom
+  route handlers.
+- **State & data** RxJS Observables, NgRx, RESTful APIs.
+- **Styling** Tailwind CSS, SCSS, Bootstrap, PrimeNG. Pixel-perfect and
+  responsive from the start.
+- **Design** Figma to code.
+- **Foundations** JavaScript and C++ for problem solving, data structures and
+  OOP. 50+ solved problems.
+- **Tools** Git and GitHub.
+
+## Experience & training
+
+| Role | Where | When |
 | :--- | :--- | :--- |
-| Architecting responsive, high-performance Angular apps | Led Front-End engineering for Learnify (EdTech Platform) | Crafting intuitive UIs, Standalone Components & RxJS flows |
+| **Front-End Team Lead** | Learnify (EdTech platform) | — |
+| **Front-End Developer Trainee** | Elevate Tech | Jul 2025 – Jun 2026 |
+| **Software Solution & Problem Solving Trainee** | Elevate Tech | May 2025 – Aug 2025 |
+| **Programming Foundations Trainee** | Route Academy | Jun 2024 – Aug 2024 |
 
-> I'm a **Front-End Angular Developer** who builds clean, accessible, and high-performance web applications. Beyond writing component logic, I care deeply about modern web architecture — **Angular (v16–v20)**, **Clean Architecture**, **RxJS Observables**, **NgRx**, and **Signals** — and taking user interfaces all the way to production with pixel-perfect responsive designs.
-> 
-> Alongside core web development, I led the front-end strategy for **Learnify**, an AI-native university management and autistic child education platform, integrating complex RESTful APIs and real-time dashboards.
+At Elevate Tech I built single-page applications in Angular with SOLID and
+Clean Architecture across 3+ core modules, connected 10+ REST APIs with RxJS,
+and improved responsiveness by about 20%.
 
----
+## Education
 
-## ⚡ Quick Stats & Education
+**B.Sc. Business Information Systems** · Obour Higher Institute for Management
+and Informatics (AHI) · 2022 – 2026 · GPA 3.5 / 4.0 (Very Good)
 
-| 💼 Experience | 🎓 Education | 🏆 Key Role | 🧩 Problem Solving |
-| :--- | :--- | :--- | :--- |
-| **Front-End Trainee** @ Elevate Tech | **B.Sc. Information Systems**, Obour Higher Institute (AHI) | **Front-End Team Lead** @ Learnify | **JavaScript & C++** (Algorithms & Data Structures) |
+## A few things I built
 
-### 🎓 Education Details
-| Degree | Institution | Period | Grade |
-| :--- | :--- | :--- | :--- |
-| **B.Sc. Business Information Systems (BIS)** | Obour Higher Institute for Management and Informatics (AHI) | 09/2022 – 06/2026 | **GPA: 3.5 / 4.0 (Very Good)** |
+**Learnify** — AI-native university management platform. I owned the
+front-end architecture: standalone components, dynamic dashboards and custom
+routing that cut load time by 30%.
+`Angular` `TypeScript` `RxJS` `Tailwind` `PrimeNG` `REST APIs`
 
----
+**E-Commerce SPA** — a full online store built on the Angular ecosystem, with
+reusable standalone components, lazy loading and RxJS state handling.
+`Angular` `TypeScript` `RxJS` `SCSS` `Bootstrap`
 
-## 🛠️ Tech Stack & Tools
+**[Hospital Management System](https://github.com/YaraTharw0t/hos-project)** —
+a responsive medical dashboard with live patient schedules and interactive
+controls.
+`HTML5` `CSS3` `JavaScript` `Bootstrap`
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=angular,ts,js,html,css,sass,bootstrap,tailwind,figma,git,cpp" alt="Languages and Tools" />
-</div>
+## How I like to code
 
----
+> *"Code is like humor. When you have to explain it, it's bad."*
 
-## 💼 Professional Experience & Training
-
-| Role | Company / Academy | Duration | Type |
-| :--- | :--- | :--- | :--- |
-| **Front-End Developer Trainee** | Elevate Tech | Jul 2025 – Jun 2026 | Internship |
-| **Software Solution & Problem Solving Trainee** | Elevate Tech | May 2025 – Aug 2025 | Internship |
-| **Programming Foundations Trainee** | Route Academy | Jun 2024 – Aug 2024 | Internship |
-
-### 🏅 Key Training Achievements
-* **@Elevate Tech:** Architected scalable single-page applications using Angular, applying SOLID principles and Clean Architecture across 3+ core modules. Optimized reactive data flows with RxJS, integrating 10+ RESTful APIs and boosting responsiveness by 20%.
-* **@Problem Solving:** Engineered 50+ algorithmic solutions in JavaScript & C++, mastering Data Structures and Object-Oriented Programming (OOP) fundamentals.
+Small reusable components. Performance first. Pixel perfection.
 
 ---
 
-## 🚀 Featured Projects
-
-#### 🎓 **Learnify — AI-Native University Management Platform**
-> An advanced EdTech platform for university operations and autistic child education. Managed the Front-End architecture, Standalone Components structure, dynamic dashboards, and custom routing handlers to reduce load times by 30%.
-* **Tech Stack:** `Angular (v16+)`, `TypeScript`, `RxJS`, `Tailwind CSS`, `PrimeNG`, `REST APIs`
-
----
-
-#### 🛍️ **E-Commerce Single Page Application (SPA)**
-> Developed a dynamic, fully featured E-commerce platform leveraging the Angular ecosystem, maximizing code reusability via custom standalone components, lazy loading, and RxJS state handling.
-* **Tech Stack:** `Angular`, `TypeScript`, `RxJS Observables`, `SCSS`, `Bootstrap`, `RESTful API`
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YaraTharw0t/YaraTharw0t/output/github-snake-dark.svg"/>
+    <img src="https://raw.githubusercontent.com/YaraTharw0t/YaraTharw0t/output/github-snake.svg" alt="contribution snake" width="100%"/>
+  </picture>
+</p>
 
 ---
 
-#### 🏥 **Hospital Management System**
-> A responsive multi-page medical dashboard interface featuring live patient schedules, event handling, dynamic DOM manipulations, and interactive user controls.
-* **Tech Stack:** `HTML5`, `CSS3`, `JavaScript (ES6+)`, `Bootstrap`
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=YaraTharw0t&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-  &nbsp;&nbsp;
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=YaraTharw0t&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-
-</div>
-
----
-
-## 🌸 My Coding Philosophy
-
-> 💡 *"Code is like humor. When you have to explain it, it’s bad."*
-> 
-> 🎨 **Component Reusability:** Writing clean, standalone Angular modules that scale effortlessly.
-> ⚡ **Performance First:** Lazy loading, efficient RxJS streams, and snappy UI responses.
-> ✨ **Pixel Perfection:** Turning complex Figma concepts into smooth, interactive web applications.
-
----
-
-<!-- Animated Footer -->
-<div align="center">
-
-  <br />
-
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=EC4899&center=true&vCenter=true&width=500&lines=Learning%2C+Coding%2C+and+Growing+...;Challenge+Accepted!+%E2%9C%A8;Building+the+Future+with+Angular+%F0%9F%9A%80" alt="Animated Footer Typing SVG" />
-  </a>
-
-</div>
+<p align="center">
+  <a href="mailto:yara2563th@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" height="24"/></a>
+  <a href="https://linkedin.com/in/yara-tharwat"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" height="24"/></a>
+  <a href="https://github.com/YaraTharw0t"><img src="https://img.shields.io/github/followers/YaraTharw0t?label=Followers&style=flat&logo=github&color=F472B6" height="24"/></a>
+</p>
