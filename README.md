@@ -47,8 +47,7 @@ management and education for autistic children.
 
 | Role | Where | When |
 | :--- | :--- | :--- |
-| **Front-End Team Lead** | Learnify (EdTech platform) | — |
-| **Front-End Developer Trainee** | Elevate Tech | Jul 2025 – Jun 2026 |
+| **Front-End Team Lead** | Learnify · Graduation project (EdTech platform) | Sep 2025 – Jun 2026 || **Front-End Developer Trainee** | Elevate Tech | Jul 2025 – Jun 2026 |
 | **Software Solution & Problem Solving Trainee** | Elevate Tech | May 2025 – Aug 2025 |
 | **Programming Foundations Trainee** | Route Academy | Jun 2024 – Aug 2024 |
 
