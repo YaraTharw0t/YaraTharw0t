@@ -63,13 +63,22 @@ and Informatics (AHI) · 2022 – 2026 · GPA 3.5 / 4.0 (Very Good)
 
 ## A few things I built
 
-**Learnify** — AI-native university management platform. I owned the
+**[Sakeena — Life Planner](https://github.com/YaraTharw0t/Sakeena-Life-Planner)** *(in progress)* —
+a calm all-in-one planner: weekly plan with prayer times and a Pomodoro timer,
+habits, goals, vision board, monthly budgets, month and year views, reminders,
+and a voice AI assistant powered by Gemini. Built on Angular Signals with
+Firebase login and offline-first cloud sync.
+`Angular 20` `Signals` `Firebase` `Tailwind` `Gemini API`
+
+**[Learnify](https://github.com/YaraTharw0t/Learnify)** — AI-native university management platform. I owned the
 front-end architecture: standalone components, dynamic dashboards and custom
 routing that cut load time by 30%.
 `Angular` `TypeScript` `RxJS` `Tailwind` `PrimeNG` `REST APIs`
 
-**E-Commerce SPA** — a full online store built on the Angular ecosystem, with
-reusable standalone components, lazy loading and RxJS state handling.
+**[E-Commerce SPA](https://github.com/YaraTharw0t/E-commerce)** — a full online store in Angular:
+sign up and login with route guards, password reset, products, categories and
+brands, cart, checkout and order history. Reusable standalone components, lazy
+loading and RxJS state handling.
 `Angular` `TypeScript` `RxJS` `SCSS` `Bootstrap`
 
 **[Hospital Management System](https://github.com/YaraTharw0t/hos-project)** —
