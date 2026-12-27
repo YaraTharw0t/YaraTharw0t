@@ -1,9 +1,11 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/YaraTharw0t/YaraTharw0t/main/assets/card.svg" alt="Yara Tharwat — Front-End Angular Developer" width="49%"/>
-  <img src="assets/Debbie%20Balboa.gif" alt="Yara's workspace" width="49%"/>
+  <a href="https://yara-tharwat.vercel.app/"><img src="https://raw.githubusercontent.com/YaraTharw0t/room-portfolio/main/docs/room.gif" alt="Yara's 3D room, with a small cat chasing a dot of light" width="49%"/></a>
 </p>
 
 <p align="center"><strong>Driven by curiosity, clean code, and passion for smooth user experiences.</strong></p>
+
+<p align="center"><strong>🚪 <a href="https://yara-tharwat.vercel.app/">Step into my 3D room</a></strong> · <a href="https://yara-tharwat.vercel.app/?view=2d">Quick 2D version</a></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white" height="22"/>
@@ -47,7 +49,8 @@ management and education for autistic children.
 
 | Role | Where | When |
 | :--- | :--- | :--- |
-| **Front-End Team Lead** | Learnify · Graduation project (EdTech platform) | Sep 2025 – Jun 2026 || **Front-End Developer Trainee** | Elevate Tech | Jul 2025 – Jun 2026 |
+| **Front-End Team Lead** | Learnify · Graduation project (EdTech platform) | Sep 2025 – Jun 2026 |
+| **Front-End Developer Trainee** | Elevate Tech | Jul 2025 – Jun 2026 |
 | **Software Solution & Problem Solving Trainee** | Elevate Tech | May 2025 – Aug 2025 |
 | **Programming Foundations Trainee** | Route Academy | Jun 2024 – Aug 2024 |
 
@@ -61,6 +64,12 @@ and improved responsiveness by about 20%.
 and Informatics (AHI) · 2022 – 2026 · GPA 3.5 / 4.0 (Very Good)
 
 ## A few things I built
+
+**[3D Room Portfolio](https://github.com/YaraTharw0t/room-portfolio)** ([live](https://yara-tharwat.vercel.app/)) —
+my real room turned into an interactive portfolio: open the door, look around,
+and click the laptop, the photo wall or the wardrobe to explore my work. It has
+a quick 2D version and a mobile layout. Built with AI assistance.
+`Angular 20` `Signals` `TypeScript` `Three.js` `Blender`
 
 **[Sakeena — Life Planner](https://github.com/YaraTharw0t/Sakeena-Life-Planner)** *(in progress)* —
 a calm all-in-one planner: weekly plan with prayer times and a Pomodoro timer,
@@ -103,6 +112,7 @@ Small reusable components. Performance first. Pixel perfection.
 ---
 
 <p align="center">
+  <a href="https://yara-tharwat.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-C04DFF?style=flat&logo=vercel&logoColor=white" height="24"/></a>
   <a href="mailto:yara2563th@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" height="24"/></a>
   <a href="https://linkedin.com/in/yara-tharwat"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" height="24"/></a>
   <a href="https://github.com/YaraTharw0t"><img src="https://img.shields.io/github/followers/YaraTharw0t?label=Followers&style=flat&logo=github&color=F472B6" height="24"/></a>
